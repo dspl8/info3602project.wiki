@@ -5,3 +5,13 @@
 
 ***
 # Goals
+
+1. Determine redesign aesthetic prior to theme selection
+2. 
+
+-
+-
+-
+-
+-
+-
