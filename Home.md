@@ -1,15 +1,21 @@
-Welcome to the INFO 3602- Web Technologies II Project Wiki!
+<div align="center"> # Welcome to the INFO 3602- Web Technologies II Project Wiki!</div>
+
 ***
-Here we dive into the documentation aspect of this project. 
-The pages of the project are as follows:
-1.Overview
-2.Project Team & Goals
-3.Content Structure
-4.Design
-5.Functionality
+<div align="left"> **Domain:** E-commerce Website </div>
+<div align="right"> **Company:** Integrated Systems Security </div>
+
 ***
-Domain: E-commerce Website
-Company: Integrated Systems Security
+Here we dive into the documentation aspect of this project.  
+The table that follows lists the pages and a short description of what they contain:  
+| Title         | Description   |
+| ------------- |:-------------:|
+| Overview      |  | 
+| Project Team & Goals | |
+| Content Structure |   |
+| Design | |
+|Functionality | |
+<br>
+
 ***
 Group Members:
 * Aaron Ali-Khan
