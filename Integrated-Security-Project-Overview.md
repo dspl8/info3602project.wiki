@@ -1,5 +1,3 @@
-Welcome to the info3602project wiki!
->  Overview, Project Team, Goals, Content Structure, Design, Functionality
 # Overview
 The Integrated Security Systems Limited website is a project that facilitates the purchasing of security equipment such as cameras, alarm sensors, fire detector sensors and other similar items online. An e-commerce site serves to enhance the company's competitive advantage as well as the customer's experience. Our project is a redesign of the company's current design. __Customers can pay via credit card or cash upon pick up/delivery or they can opt to pay online if they prefer. __Users can browse the site however, an account must be created in order for them to add items to their cart or wish-list. 
 
