@@ -6,7 +6,7 @@ The login function is handled by WordPress and all form data is sent to the admi
 ***
 ## Plugins Used
 * <b> WooCommerce</b>  
-      <p> This is a flexible, open-source eCommerce solution built on WordPress. Some key features include:Product, Cart, and Checkout pages, secure payments by credit card and alternatives, configurable shipping options, allowance to integrate content and commerce across your site via modular blocks, Facebook integration, Google analytics and Central store dashboard with key metrics.  </p>
+      <p> This is a flexible, open-source e-commerce solution built on WordPress. Some key features include: Product, Cart, and Checkout pages, secure payments by credit card and alternatives, configurable shipping options, allowance to integrate content and commerce across your site via modular blocks, Facebook integration, sale analytics and Central store dashboard with key metrics.  </p>
       <p>WooCommerce allows the independent running of an eCommerce site without the need for a web developer. Store design starts with a theme of the developers choice, from there it permits the easy creation, modification, and scaling of the store.</p>
 
 * <b>Woocommerce Stripe Gateway</b> 
