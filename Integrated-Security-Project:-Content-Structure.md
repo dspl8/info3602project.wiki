@@ -1,6 +1,6 @@
 <h1>Site Map </h1>
 
-[Click Here](https://drive.google.com/open?id=1tpryu4nZknn-s1_y-19eain_Slb7Yrsi) to view the Site Map <br>
+[Click Here](https://www.gloomaps.com/kxeJ2nynKc) to view the Site Map <br>
 
 https://www.gloomaps.com/kxeJ2nynKc
 
