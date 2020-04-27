@@ -1,5 +1,4 @@
-modern ecommerce look, product layouts inspired by online stores, appropriate category titles and permalinks that are organized for easy navigation, oceanwp theme was the most fitting to what we pictured plus header and footer ideal for our color scheme. 
+# Design
+For the redesign, we were aiming for a modern e-commerce look and feel. We wanted to organize the information in such a way that not only was it aesthetic but was also functional. The product page layout was inspired by that of popular online stores/e-commerce websites. 
 
-Oceanwp layout stuff added functionality in terms of the header and footer as well as page customization(theme panel).
-
-link to https://store.oceanwp.org/
+The [Oceanwp theme](https://store.oceanwp.org/) was selected as it was our ideal design prospect and it added functionality in terms of the header and footer. It also offered the option of page customization through the theme panel.
