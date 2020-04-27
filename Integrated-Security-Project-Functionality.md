@@ -16,18 +16,18 @@ The login function is handled by WordPress and all form data is sent to the admi
      <p> This  is an all-in-one site acceleration plugin, featuring an exclusive server-level cache and a collection of optimization features. It's a highly customizable high-performance page cache for dynamic content built into LiteSpeed Web Server. Enabling this cache in the hosting account speeds up the Wordpress.</p>
 
 * <b> Advanced Custom Fields</b> 
-      <p> This plugin grants full control of the WordPress edit screens & custom field data. Its field builder allows the quick and easy addition of fields to WordPress edit screens. Fields include posts, users, taxonomy terms, media, comments as well as custom options pages. </p>
+      <p> This plugin grants full control of the WordPress edit screens & custom field data. Its field builder allows the quick and easy addition of fields to WordPress edit screens. Fields include posts, users, taxonomy terms, media, comments as well as custom options pages. This was used to create the custom fields and relationships. </p>
 
 * <b> Members</b>
-      <p>This user, role, and capability editor plugin grants control over permissions on one's site, a feature which is traditionally only available to developers who know how to manually code. Features include the editing, creation, and deletion of roles as well as capabilities for these roles, assigning of multiple roles to any user, granting of content permissions among others. </p>
+      <p>This user, role, and capability editor plugin grants control over permissions on one's site, a feature which is traditionally only available to developers who know how to manually code. Features include the editing, creation, and deletion of roles as well as capabilities for these roles, assigning of multiple roles to any user, granting of content permissions among others. This was used to create the user roles and specify permissions. </p>
 
 ***
 # User roles and permissions
 |Role | Capabilities Granted|
 |---|---| 
 Administrator | All |
-Author | **Posts**: read, publish, edit,edit/delete published posts. |
-Contributor | **WordPress General**: Read. <br> **Posts**: Read, edit and delete posts. |
+Author | Posts: read, publish, edit,edit/delete published posts. |
+Contributor | WordPress General: Read. <br> **Posts**: Read, edit and delete posts. |
 Customer |Reviews: Publish, edit/delete published reviews. <br> Posts: Read. |
 Editor | WordPress General: Manage links, moderate comments, read and unfilter HTML. <br> Posts: All. <br> Media: Upload files. <br> Pages: All. <br> Taxonomies: Manage categories|
 Moderator | WordPress General: All. <br> Reviews: All. <br> Promotions: All except edit private promotions <br> Posts: All <br> Fields: All <br> Field Groups: All <br> Pages: All <br> |
