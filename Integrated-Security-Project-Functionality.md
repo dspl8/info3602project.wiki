@@ -7,13 +7,13 @@ The login function is handled by WordPress and all form data is sent to the admi
 ## Plugins Used
 * <b> WooCommerce</b>  
       <p> This is a flexible, open-source e-commerce solution built on WordPress. Some key features include: Product, Cart, and Checkout pages, secure payments by credit card and alternatives, configurable shipping options, allowance to integrate content and commerce across your site via modular blocks, Facebook integration, sale analytics and Central store dashboard with key metrics.  </p>
-      <p>WooCommerce allows the independent running of an eCommerce site without the need for a web developer. Store design starts with a theme of the developers choice, from there it permits the easy creation, modification, and scaling of the store.</p>
+      <p>WooCommerce allows the independent running of an e-commerce site without the need for a web developer. Store design starts with a theme of the developers choice, from there it permits the easy creation, modification, and scaling of the store.</p>
 
 * <b>Woocommerce Stripe Gateway</b> 
      <p> This plugin extends WooCommerce, allowing payments to be taken directly on the store via Stripe’s API.  It includes Apple Pay support, which means customers can pay using payment details associated with their Apple ID. In addition to Web Payments API support, in which customers can pay using payment details associated to their mobile devices, in browsers supporting the Web Payments API (Chrome for Android, among others). It ensures a simple way of accepting payments online. </p>
 
 * <b>Litespeed Cache</b>
-     <p> This  is an all-in-one site acceleration plugin, featuring an exclusive server-level cache and a collection of optimization features. It's a highly customizable high-performance page cache for dynamic content built into LiteSpeed Web Server. Enabling this cache in the hosting account speeds up the Wordpress.</p>
+     <p> This  is an all-in-one site acceleration plugin, featuring an exclusive server-level cache and a collection of optimization features. It is a highly customizable, high-performance page cache for dynamic content built into LiteSpeed Web Server. Enabling this cache in the hosting account speeds up Wordpress.</p>
 
 * <b> Advanced Custom Fields</b> 
       <p> This plugin grants full control of the WordPress edit screens & custom field data. Its field builder allows the quick and easy addition of fields to WordPress edit screens. Fields include posts, users, taxonomy terms, media, comments as well as custom options pages. This was used to create the custom fields and relationships. </p>
