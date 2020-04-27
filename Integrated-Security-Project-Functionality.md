@@ -9,7 +9,7 @@ The login function is handled by WordPress and all form data is sent to the admi
       <p> This is a flexible, open-source eCommerce solution built on WordPress. Some key features include:Product, Cart, and Checkout pages, secure payments by credit card and alternatives, configurable shipping options, allowance to integrate content and commerce across your site via modular blocks, Facebook integration, Google analytics and Central store dashboard with key metrics.  </p>
       <p>WooCommerce allows the independent running of an eCommerce site without the need for a web developer. Store design starts with a theme of the developers choice, from there it permits the easy creation, modification, and scaling of the store.</p>
 
-* <b>Woocommerce Stripe Gate</b> 
+* <b>Woocommerce Stripe Gateway</b> 
      <p> This plugin extends WooCommerce, allowing payments to be taken directly on the store via Stripe’s API.  It includes Apple Pay support, which means customers can pay using payment details associated with their Apple ID. In addition to Web Payments API support, in which customers can pay using payment details associated to their mobile devices, in browsers supporting the Web Payments API (Chrome for Android, among others). It ensures a simple way of accepting payments online. </p>
 
 * <b>Litespeed Cache</b>
