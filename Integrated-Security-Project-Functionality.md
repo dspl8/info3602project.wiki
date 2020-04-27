@@ -1,3 +1,7 @@
+## Hosting
+**DigitalOcean** <br>
+<p>Digital Ocean is a cloud infrastructure provider that offers cloud services that help to deploy and scale applications that run simultaneously on multiple computers.<p>
+
 ## Plugins Used
 * <b> WooCommerce</b>  
       <p> This is a flexible, open-source eCommerce solution built on WordPress. Some key features include:Product, Cart, and Checkout pages, secure payments by credit card and alternatives, configurable shipping options, allowance to integrate content and commerce across your site via modular blocks, Facebook integration, Google analytics and Central store dashboard with key metrics.  </p>
@@ -13,12 +17,22 @@
       <p> This plugin grants full control of the WordPress edit screens & custom field data. Its field builder allows the quick and easy addition of fields to WordPress edit screens. Fields include posts, users, taxonomy terms, media, comments as well as custom options pages. </p>
 
 * <b> Members</b>
-      <p>  This user, role, and capability editor plugin grants control over permissions on one's site, a feature which is traditionally only available to developers who know how to manually code. Features include the editing, creation, and deletion of roles as well as capabilities for these roles, assigning of multiple roles to any user, granting of content permissions among others. </p>
+      <p>This user, role, and capability editor plugin grants control over permissions on one's site, a feature which is traditionally only available to developers who know how to manually code. Features include the editing, creation, and deletion of roles as well as capabilities for these roles, assigning of multiple roles to any user, granting of content permissions among others. </p>
 
 User roles and permissions
-- Administrator : Permission is granted to all capabilities  
-- Author : Permission is granted to public post manipulation such as creation, editing and deletion. They can also read public posts. Access is denied to all private posts capabilities.
-- z  : yeet
+|Role | Capabilities Granted|
+|---|---| 
+Administrator | All |
+Author | **Posts**: read, publish, edit,edit/delete published posts. |
+Contributor | **WordPress General**: Read. <br> **Posts**: Read, edit and delete posts. |
+Customer |Reviews: Publish, edit/delete published reviews. <br> Posts: Read. |
+Editor | WordPress General: Manage links, moderate comments, read and unfilter HTML. <br> Posts: All. <br> Media: Upload files. <br> Pages: All. <br> Taxonomies: Manage categories|
+Moderator | WordPress General: All. <br> Reviews: All. <br> Promotions: All except edit private promotions <br> Posts: All <br> Fields: All <br> Field Groups: All <br> Pages: All <br> |
+Promoter | WordPress General: All <br> Promotions: All <br> Posts: Read <br> Fields: All <br> Field Groups: All <br> Pages: All <br> |
+Shop Manager | WordPress General: Edit files, import, export, manage links, moderate comments, read <br> Orders: All <br> Coupons: All <br> Posts: All <br> Refunds: All <br> Variations: All <br> Products: All <br> Media: All <br> Pages: All <br> Taxonomies: All <br> Appearance: Edit theme option <br> Users: List <br> Custom: All except restrict content |
+Subscriber | WordPress General: Read <br> Posts: Read <br> Pages: Read <br>|
+
+
 
 host : digitalocean - assigns the IP address. creates virtual server and gives resources to run site on, contains database
 wordpress handles logins since 
