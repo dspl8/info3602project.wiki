@@ -19,7 +19,7 @@ The login function is handled by WordPress and all form data is sent to the admi
       <p> This plugin grants full control of the WordPress edit screens & custom field data. Its field builder allows the quick and easy addition of fields to WordPress edit screens. Fields include posts, users, taxonomy terms, media, comments as well as custom options pages. This was used to create the custom fields and relationships. </p>
 
 * <b> Members</b>
-      <p>This user, role, and capability editor plugin grants control over permissions on one's site, a feature which is traditionally only available to developers who know how to manually code. Features include the editing, creation, and deletion of roles as well as capabilities for these roles, assigning of multiple roles to any user, granting of content permissions among others. This was used to create the user roles and specify permissions. </p>
+      <p>This user, role, and capability editor plugin grants control over permissions a Wordpress site, a feature which is traditionally only available to developers who know how to manually code. Features include the editing, creation, and deletion of roles as well as capabilities for these roles, assigning of multiple roles to any user, granting of content permissions among others. This was used to create the user roles and specify permissions. </p>
 
 ***
 # User roles and permissions
