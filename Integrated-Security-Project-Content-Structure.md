@@ -2,8 +2,5 @@
 
 [Click Here](https://www.gloomaps.com/kxeJ2nynKc) to view the Site Map <br>
 
-https://www.gloomaps.com/kxeJ2nynKc
-
-![Site Map](https://www.gloomaps.com/kxeJ2nynKc)
-
 As the map above would show, the home page is at the top of the site's hierarchical structure. The sub-pages that fall right below are our main child pages. 
+<br> Our first child page, My Account, has 7 tabs. The first of which is the default Dashboard tab, this is where we initially go when My Account is clicked. Upon arrival the user is greeted with the generic '''Hello [username] (not [username]? Log out)''', here the user can view their recent orders, manage their shipping and billing addresses, and edit their password and account details. The second tab is the Orders tab, this page displays orders made by the user, if not has been made yet a notice is displayed with the option the Browse Products. Similarly, the third tab, Downloads is the same. It displays downloads made by the user and if none are available yet, a notice is displayed with the option the Browse Products. The fourth tab, Addresses, displays the usr's Billing and Shipping Addresses, if these have not been set up yet, the option to add in this information is available. When clicked, we are directed to the Edit Address page, depending on which option was selected to add the URL and form data would reflect that. Once the form is filled, information is sent to the administrators email.
